@@ -1,15 +1,16 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Hi,%20I'm%20Md.%20Rasel%20Hasan%20Sabuj&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" alt="Learning Resources Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Hi,%20I'm%20Md.%20Asif&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" alt="Asif Profile Banner"/>
 </p>
 
-<img align="center" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=SWE+Student+%7C+Problem+Solver;Competitive+Programmer+%7C+C%2B%2B+Developer;Python+%7C+JavaScript+Enthusiast;AI+%26+Web+Development+Explorer;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=CSE+Student+%7C+BUBT;C+%7C+C%2B%2B+Programmer;Aspiring+Software+Engineer;Problem+Solving+Enthusiast;Always+Learning+%7C+Always+Building" alt="Typing SVG"/>
+</p>
 
-<!-- ANIMATION ADDED: waving hand + visitor counter -->
 <p align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" alt="Waving hand"/>
-  <img src="https://img.shields.io/github/followers/raselhasansabuj?label=Followers&style=for-the-badge&logo=github" alt="Followers"/>
+  <img src="https://img.shields.io/github/followers/asif-0001?label=Followers&style=for-the-badge&logo=github" alt="Followers"/>
 </p>
-
 
 ---
 
@@ -19,18 +20,20 @@
 class Developer {
 public:
 
-    string name = "Md. Rasel Hasan Sabuj";
-    string role = "SWE Student";
-    string university = "Daffodil International University";
+    string name = "Md. Asif";
+    string role = "CSE Student";
+    string university = "Bangladesh University of Business and Technology (BUBT)";
 
     vector<string> languages = {
         "C",
-        "C++",
-        "Python",
-        "Java",
-        "MySQL",
-        "JavaScript"
+        "C++"
+    };
 
+    vector<string> tools = {
+        "Code::Blocks",
+        "Git",
+        "GitHub",
+        "Sublime Text"
     };
 
     string currentGoal =
@@ -48,72 +51,58 @@ public:
 ### 👨‍💻 Programming Languages
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
-
-</p>
-
-### 🌐 Web & Development
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nextjs,nodejs" />
-
+  <img src="https://skillicons.dev/icons?i=c,cpp" />
 </p>
 
 ### 🛠️ Tools & Technologies
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,firebase" />
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Code::Blocks-IDE-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sublime_Text-Editor-orange?style=for-the-badge&logo=sublimetext&logoColor=white" />
 </p>
 
 ---
 
 ## 🌱 Currently Learning
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
 
 I'm currently working on improving my skills in:
 
-* 🧩 Advanced Data Structures & Algorithms
 * ⚡ Modern C++
-* 🐍 Python Development
-* 🌐 Web Development
-* 🔌 REST APIs
-* 🤖 AI/ML Fundamentals
-* 🐳 Docker
 * 🔧 Git & GitHub
+* 🧩 Problem Solving
 * 🏗️ Software Engineering
-* 🧠 Problem Solving
 
 <br clear="right"/>
 
 ---
 
-<!-- ANIMATION ADDED: GitHub stats section -->
 ## 📊 My GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=raselhasansabuj&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=asif-0001&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=raselhasansabuj&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raselhasansabuj&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=asif-0001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asif-0001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=36BCF7&center=true&vCenter=true&width=700&lines=Learn+%E2%86%92+Practice+%E2%86%92+Build+%E2%86%92+Improve;Keep+Coding.+Keep+Growing.;Every+bug+is+a+lesson." alt="Animated Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=36BCF7&center=true&vCenter=true&width=700&lines=Learn+%E2%86%92+Practice+%E2%86%92+Build+%E2%86%92+Improve;Keep+Coding.+Keep+Growing.;Every+bug+is+a+lesson." alt="Animated Quote"/>
 </p>
 
 <!-- Contribution graph snake (generated by .github/workflows/snake.yml) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raselhasansabuj/raselhasansabuj/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raselhasansabuj/raselhasansabuj/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/raselhasansabuj/raselhasansabuj/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asif-0001/asif-0001/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asif-0001/asif-0001/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/asif-0001/asif-0001/output/github-snake-dark.svg" />
   </picture>
 </p>
 
@@ -123,19 +112,19 @@ I'm currently working on improving my skills in:
 
 <p align="center">
 
-<a href="https://github.com/raselhasansabuj">
+<a href="https://github.com/asif-0001">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/raselhasansabuj/">
+<a href="https://www.linkedin.com/in/md-asif-706450411/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.facebook.com/raseIhasansabuj">
+<a href="https://www.facebook.com/md.asif.352849">
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 
-<a href="mailto:raselhasansabuj@gmail.com">
+<a href="mailto:tlasif69@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -143,10 +132,9 @@ I'm currently working on improving my skills in:
 
 ---
 
-
 ### ⭐ Thanks for visiting my profile!
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 
 **Keep Learning • Keep Building • Keep Solving 🚀**
 
